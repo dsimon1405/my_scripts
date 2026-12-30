@@ -1,0 +1,8 @@
+  только unstaged
+git diff > scripts/1_generators/1.txt
+  только staged
+git diff --staged > scripts/1_generators/1.txt
+  все
+git diff HEAD > scripts/1_generators/1.txt
+
+git show  > scripts/1_generators/1.txt
